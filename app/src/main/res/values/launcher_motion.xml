@@ -1,0 +1,1 @@
+<resources><style name="LauncherWindowMotion"><item name="android:windowEnterAnimation">@anim/launcher_enter</item><item name="android:windowExitAnimation">@anim/launcher_exit</item></style></resources>

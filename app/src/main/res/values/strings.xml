@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Galaxy Switch OS</string>
+    <string name="game_launch_accessibility_description">Mantiene el arte del juego durante el arranque de juegos Android y ROMs, y comprueba solo la ventana del juego hasta que aparece imagen. No guarda capturas.</string>
+</resources>

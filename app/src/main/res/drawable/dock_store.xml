@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Vector contours and gradient reconstructed from the user's original store sketch. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:width="58dp" android:height="58dp" android:viewportWidth="676" android:viewportHeight="676">
+<group android:scaleX="0.84" android:scaleY="0.84" android:pivotX="338" android:pivotY="338">
+<group android:translateX="-174.0" android:translateY="-140.0">
+<path android:pathData="M176.0,312.0 L176.0,712.0 Q176.0,718.0 177.5,723.0 Q179.0,734.0 182.5,743.5 Q186.0,753.0 189.0,758.5 Q192.0,764.0 197.5,771.0 Q203.0,778.0 211.0,785.0 Q219.0,792.0 231.0,798.5 Q243.0,805.0 257.5,808.0 Q272.0,811.0 511.0,811.0 Q750.0,811.0 761.5,809.0 Q773.0,807.0 785.0,801.5 Q797.0,796.0 805.0,790.0 Q813.0,784.0 821.5,774.0 Q830.0,764.0 835.5,752.5 Q841.0,741.0 843.5,726.5 L846.0,712.0 L846.0,312.0 L748.0,312.0 L712.0,235.5 Q676.0,159.0 671.0,154.0 Q666.0,149.0 659.5,146.5 Q653.0,144.0 509.5,144.5 Q366.0,145.0 361.5,147.0 Q358.0,149.0 353.0,154.0 Q348.0,159.0 312.0,235.5 L276.0,312.0 L176.0,312.0 Z" android:fillType="evenOdd">
+<aapt:attr name="android:fillColor"><gradient android:type="linear" android:startX="511.91" android:startY="143.97" android:endX="512.07" android:endY="811.06"><item android:offset="0.000" android:color="#F2A60E"/><item android:offset="0.125" android:color="#F2A60E"/><item android:offset="0.250" android:color="#F2A60E"/><item android:offset="0.375" android:color="#F3A90D"/><item android:offset="0.500" android:color="#F6B009"/><item android:offset="0.625" android:color="#FAB806"/><item android:offset="0.750" android:color="#FDC002"/><item android:offset="0.875" android:color="#FEC301"/><item android:offset="1.000" android:color="#FEC301"/></gradient></aapt:attr>
+</path>
+<path android:fillColor="#FFFFFF" android:fillType="evenOdd" android:pathData="M396,209 L628,209 L677,312 L347,312 Z"/>
+</group>
+</group>
+</vector>

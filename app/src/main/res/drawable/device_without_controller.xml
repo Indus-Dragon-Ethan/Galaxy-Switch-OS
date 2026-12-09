@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Marco y pantalla compartidos con el estado conectado; esquinas rectas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp" android:height="68dp"
+    android:viewportWidth="3217" android:viewportHeight="1353">
+    <path android:fillColor="#FFFFFF" android:fillType="evenOdd"
+        android:pathData="M488,3 H2728 V1346 H488 Z M625,81 H2590 V1277 H625 Z"/>
+</vector>
