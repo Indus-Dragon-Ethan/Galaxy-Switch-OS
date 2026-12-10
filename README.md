@@ -19,6 +19,8 @@ El proyecto nació para acercar la experiencia de una consola portátil a más d
 
 Galaxy Switch OS es un proyecto independiente. No está afiliado, patrocinado ni respaldado por Nintendo ni por otras compañías cuyos sistemas o marcas puedan aparecer en la aplicación. El nombre y la interfaz pertenecen a este proyecto; no se incluyen juegos ni contenido de esas compañías.
 
+![Mando](1.%20Mando.png)
+
 ## Estado del proyecto
 
 La versión publicada actualmente es **0.0.8 Beta**. Galaxy Switch OS sigue en desarrollo y se prueba en una variedad limitada de dispositivos. Algunas funciones pueden comportarse de forma distinta según la versión de Android, el fabricante, el mando conectado y el emulador elegido.
@@ -34,6 +36,10 @@ Los comentarios y los informes de errores son bienvenidos; ayudan a decidir qué
 - Organización de juegos Android y títulos añadidos desde consolas configuradas.
 - Fichas de juego con imágenes y datos cuando la fuente de metadatos encuentra información disponible.
 - Navegación mediante mando, teclado compatible o pantalla táctil.
+
+![Claro y oscuro](2.%20Claro%20y%20Oscuro.png)
+![Biblioteca](6.%20Bibliteca.png)
+![Aplicaciones](8.%20Aplicaciones.png)
 
 ### Consolas y juegos
 
@@ -58,6 +64,8 @@ Galaxy Switch OS puede buscar información y material gráfico para los juegos m
 
 La disponibilidad y los resultados dependen de cada servicio, la conexión a internet y la coincidencia del nombre del juego.
 
+![Extracción](5.%20Extraccion.png)
+
 ### Personalización
 
 - Apariencia clara u oscura.
@@ -65,11 +73,17 @@ La disponibilidad y los resultados dependen de cada servicio, la conexión a int
 - Fondos de pantalla y opciones visuales para adaptar el launcher.
 - Música de fondo y sonidos de navegación configurables.
 
+![Fondos de héroes](3.%20Fondo%20Heros.png)
+![Entrar al juego](4.%20EntrarJuego.png)
+![Ficha de detalles](7.%20Ficha%20Detalles.png)
+
 ### Panel de control y notificaciones
 
 El panel de control reúne accesos rápidos y controles del dispositivo, como brillo y volumen. También puede mostrar notificaciones de Android y, cuando la aplicación de origen lo permite, ofrecer acciones como responder a determinados mensajes.
 
 Algunas opciones necesitan permisos de Android. El launcher los solicita solo para las funciones que los utilizan; puedes revisarlos en los ajustes del dispositivo.
+
+![Panel de notificaciones](9.%20Panel%20Notificaciones.png)
 
 ## Primeros pasos
 
