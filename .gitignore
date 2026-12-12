@@ -1,0 +1,42 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Private signing material: never commit signing keys or their passwords.
+*.jks
+*.keystore
+*.p12
+/key.properties
+/keystore.properties
+
+# Keep application and worker source out of the public repository.
+/app/src/
+/infra/igdb-worker/
+
+# Local notes, build artifacts, and IDE state are not published.
+/README.md
+*.apk
+*.aab
+*.log
+/.idea/
+
+# Common local credentials and API configuration.
+.env
+.env.*
+*.pem
+*.key
+*.secret
+google-services.json
