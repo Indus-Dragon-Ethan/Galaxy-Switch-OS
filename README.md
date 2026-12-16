@@ -2,7 +2,7 @@
 
 Una experiencia de consola para Android, pensada para jugar con mando o con la pantalla táctil.
 
-[Descargar la beta](https://github.com/Indus-Dragon-Ethan/Galaxy-Switch-OS/raw/refs/tags/v0.0.8-beta.1/downloads/Galaxy-Switch-OS-0.0.8.apk) · [Discord](https://discord.gg/5eU3Uqdp8) · [Apoyar el proyecto en Ko-fi](https://ko-fi.com/dtrebol9234)
+[Discord](https://discord.gg/5eU3Uqdp8) · [Apoyar el proyecto en Ko-fi](https://ko-fi.com/dtrebol9234)
 
 <!--
 Cuando tengas las capturas, guárdalas en docs/images/ y activa las líneas correspondientes:
